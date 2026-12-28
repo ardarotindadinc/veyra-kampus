@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Harita erişimi · Veyra Yazılım</title>
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet">
+<meta name="theme-color" content="#0b1022">
+<link rel="icon" href="acik/ikon.svg" type="image/svg+xml">
+<link rel="preload" href="acik/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Manrope;src:url(acik/manrope.woff2) format('woff2');font-weight:200 800;font-display:swap}
+@font-face{font-family:Manrope;src:url(acik/manrope-ext.woff2) format('woff2');font-weight:200 800;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+1EF2-1EFF}
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;min-height:100dvh;display:grid;grid-template-rows:auto 1fr auto;padding:26px clamp(20px,5vw,64px);font:500 16px/1.6 Manrope,system-ui,sans-serif;color:#fff;background:#0b1022;-webkit-font-smoothing:antialiased}
+body::before,body::after{content:'';position:fixed;inset:0;z-index:-1}
+body::before{background:url(acik/arka.webp) center/cover}
+body::after{background:linear-gradient(90deg,rgba(11,16,34,.94) 20%,rgba(11,16,34,.5) 75%,rgba(11,16,34,.35))}
+header svg{display:block;width:auto;height:40px}
+main{align-self:center;width:min(480px,100%);padding:40px 0}
+h1{font-size:clamp(34px,5vw,54px);font-weight:800;line-height:1.06;letter-spacing:-.045em;text-wrap:balance}
+p{margin-top:18px;color:rgba(255,255,255,.8)}
+label{display:block;margin:34px 0 8px;font-size:14px;font-weight:700}
+.sira{display:flex;gap:10px}
+input{flex:1;min-width:0;height:58px;padding:0 18px;border:1.5px solid rgba(255,255,255,.3);border-radius:16px;background:rgba(255,255,255,.08);color:#fff;font:700 18px/1 Manrope,sans-serif;letter-spacing:.06em;text-transform:uppercase}
+input::placeholder{color:rgba(255,255,255,.4)}
+input:focus{outline:0;border-color:#8099ff;background:rgba(255,255,255,.12)}
+input[aria-invalid=true]{border-color:#ffb020}
+button{height:58px;padding:0 26px;border:0;border-radius:16px;background:#2e5bff;color:#fff;font:800 16px/1 Manrope,sans-serif;white-space:nowrap;cursor:pointer;transition:background .2s}
+button:hover{background:#1f49e0}button:disabled{opacity:.7;cursor:progress}
+#durum{min-height:26px;margin-top:10px;font-size:14px;color:#ffc65c}
+.yok{margin-top:14px;font-size:15px}a{color:#fff;font-weight:700;text-underline-offset:4px}
+:is(button,a):focus-visible{outline:3px solid #8099ff;outline-offset:3px;border-radius:14px}
+footer{font-size:14px;color:rgba(255,255,255,.7)}
+.icte{padding:22px 30px}.icte footer{display:none}.icte h1{font-size:32px}.icte label{margin-top:20px}
+@media(max-width:520px){.sira{flex-direction:column}button{width:100%}input{flex:none;width:100%}body::after{background:rgba(11,16,34,.82)}}
+</style>
+</head>
+<body>
+<header><a href="../index.html" data-site aria-label="Veyra Yazılım"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 178 52" role="img" aria-label="Veyra Yazılım"><path d="M42 0H60L39 52H21Z" fill="#ffffff"/><path d="M0 0H18L39 52H21Z" fill="#5c80ff"/><g fill="#ffffff"><path transform="translate(73 26) scale(.041)" d="M216 0 20 -540H156L284 -166L412 -540H548L352 0ZM834 15Q751 15 687.8 -20.8Q624.5 -56.5 588.8 -119.2Q553 -182 553 -263Q553 -351.5 588 -417Q623 -482.5 684.5 -518.8Q746 -555 826 -555Q911 -555 970.5 -515Q1030 -475 1058.5 -402.5Q1087 -330 1078.5 -232H944V-282Q944 -364.5 917.8 -400.8Q891.5 -437 832 -437Q762.5 -437 729.8 -394.8Q697 -352.5 697 -270Q697 -194.5 729.8 -153.2Q762.5 -112 826 -112Q866 -112 894.5 -129.5Q923 -147 938 -180L1074 -141Q1043.5 -67 977.8 -26Q912 15 834 15ZM655 -232V-333H1013V-232ZM1205 240 1309 -46 1311 38 1076 -540H1217L1375 -131H1343L1500 -540H1636L1331 240ZM1651 0V-540H1771V-408L1758 -425Q1768.5 -453 1786 -476Q1803.5 -499 1829 -514Q1848.5 -526 1871.5 -532.8Q1894.5 -539.5 1919 -541.2Q1943.5 -543 1968 -540V-413Q1945.5 -420 1915.8 -417.8Q1886 -415.5 1862 -404Q1838 -393 1821.5 -374.8Q1805 -356.5 1796.5 -331.8Q1788 -307 1788 -276V0ZM2158 15Q2100 15 2059.8 -7.2Q2019.5 -29.5 1998.8 -66.8Q1978 -104 1978 -149Q1978 -186.5 1989.5 -217.5Q2001 -248.5 2026.8 -272.2Q2052.5 -296 2096 -312Q2126 -323 2167.5 -331.5Q2209 -340 2261.5 -347.8Q2314 -355.5 2377 -365L2328 -338Q2328 -386 2305 -408.5Q2282 -431 2228 -431Q2198 -431 2165.5 -416.5Q2133 -402 2120 -365L1997 -404Q2017.5 -471 2074 -513Q2130.5 -555 2228 -555Q2299.5 -555 2355 -533Q2410.5 -511 2439 -457Q2455 -427 2458 -397Q2461 -367 2461 -330V0H2342V-111L2359 -88Q2319.5 -33.5 2273.8 -9.2Q2228 15 2158 15ZM2187 -92Q2224.5 -92 2250.2 -105.2Q2276 -118.5 2291.2 -135.5Q2306.5 -152.5 2312 -164Q2322.5 -186 2324.2 -215.2Q2326 -244.5 2326 -264L2366 -254Q2305.5 -244 2268 -237.2Q2230.5 -230.5 2207.5 -225Q2184.5 -219.5 2167 -213Q2147 -205 2134.8 -195.8Q2122.5 -186.5 2116.8 -175.5Q2111 -164.5 2111 -151Q2111 -132.5 2120.2 -119.2Q2129.5 -106 2146.5 -99Q2163.5 -92 2187 -92Z"/><path opacity="0.62" transform="translate(74 47.900) scale(.0165)" d="M143 240 247.2 -44.8 249 39.2 13.2 -540H122.8L298.8 -92.8H266.8L434.8 -540H540.2L242.8 240ZM763.2 15Q703.8 15 663 -7.1Q622.2 -29.2 601.6 -66.1Q581 -103 581 -147Q581 -187.8 595.6 -218.9Q610.2 -250 638.5 -271.9Q666.8 -293.8 708.8 -307Q744.2 -317.5 789.9 -325.6Q835.5 -333.8 885.6 -340.5Q935.8 -347.2 985.2 -354.8L947.8 -333.2Q948.5 -397.2 920.8 -427.8Q893 -458.2 825.8 -458.2Q783 -458.2 747.6 -438.5Q712.2 -418.8 698 -373.2L600.8 -403.2Q620.2 -473 676.5 -514Q732.8 -555 826.2 -555Q899 -555 952.6 -530.1Q1006.2 -505.2 1031.2 -452Q1044.2 -425.2 1047.2 -395.8Q1050.2 -366.2 1050.2 -332.8V0H958V-123.2L976 -107.8Q942.5 -45.8 890.6 -15.4Q838.8 15 763.2 15ZM782 -70.2Q826.5 -70.2 858.6 -86.1Q890.8 -102 910.1 -126.6Q929.5 -151.2 935.8 -177.2Q944 -201.2 945.1 -231.5Q946.2 -261.8 946.2 -279.2L980.2 -267Q931.2 -259.5 890.6 -253.6Q850 -247.8 817.4 -241.8Q784.8 -235.8 759 -228Q737.5 -220.8 720.6 -210.2Q703.8 -199.8 694 -184.5Q684.2 -169.2 684.2 -148Q684.2 -127 694.8 -109.4Q705.2 -91.8 726.9 -81Q748.5 -70.2 782 -70.2ZM1122.5 0V-16.2L1429.2 -446.8H1150.5V-540H1594.8V-523L1288.8 -93.2H1580.2V0ZM1707 0V-540H1811.8V0ZM1964 0V-735H2068.8V0ZM2221 0V-540H2325.8V0ZM3115 0 3115.2 -336.8Q3115.2 -394.8 3085.2 -427.5Q3055.2 -460.2 3006.2 -460.2Q2976.8 -460.2 2951.8 -446.6Q2926.8 -433 2911.5 -405.6Q2896.2 -378.2 2896.2 -337.8L2846 -363Q2845.2 -419.8 2870.5 -462.8Q2895.8 -505.8 2939.2 -529.8Q2982.8 -553.8 3036.8 -553.8Q3123.8 -553.8 3171.9 -501.2Q3220 -448.8 3220 -361.8L3219.8 0ZM2467.2 0V-540H2560.2V-384H2572.8V0ZM2791.8 0 2792 -334.2Q2792 -393.2 2762.2 -426.8Q2732.5 -460.2 2682.2 -460.2Q2633 -460.2 2602.9 -426.5Q2572.8 -392.8 2572.8 -337.8L2522.2 -369.8Q2522.2 -422.2 2547.8 -463.9Q2573.2 -505.5 2616.9 -529.6Q2660.5 -553.8 2715.2 -553.8Q2772.8 -553.8 2813.2 -529.2Q2853.8 -504.8 2875 -461.2Q2896.2 -417.8 2896.2 -360.8L2896 0Z"/></g></svg></a></header>
+<main>
+  <h1 data-y="h">Harita kodla açılıyor</h1>
+  <p data-y="p">Veyra haritasını görüştüğümüz kurumlarla paylaşıyoruz. Size verdiğimiz kodu yazın.</p>
+  <form id="kilit" novalidate>
+    <label for="kod" data-y="kod">Erişim kodu</label>
+    <div class="sira"><input id="kod" name="kod" type="text" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" enterkeyhint="go" placeholder="XXX-XXXX-XXXX-XXXX" maxlength="24" aria-describedby="durum"><button id="ac" data-y="ac">Haritayı aç</button></div>
+    <div id="durum" role="status" aria-live="polite"></div>
+  </form>
+  <p class="yok"><span data-y="yok">Kodunuz yok mu?</span> <a href="../iletisim.html" data-site data-y="iste">Bizden isteyin</a></p>
+</main>
+<footer><a href="../index.html" data-site data-y="don">Siteye dönün</a></footer>
+<noscript><style>form{display:none}</style></noscript>
+<script src="acik/kilit.js"></script>
+</body>
+</html>
